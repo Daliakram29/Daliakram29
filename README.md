@@ -1,32 +1,41 @@
 # Hi, I'm Dalya.
 
-**Software Engineering | Data Science | Machine Learning**
+I have a habit of asking one more question than I originally planned.
 
-I like questions that don't have obvious answers.
+Usually, it starts with something small. A pattern in a dataset that doesn't quite make sense, a model that performs well during training but struggles with new examples, or a result that makes me wonder what I might have missed.
 
-I explore data, experiment with machine learning models, and build things to understand how they work. My interests are taking me deeper into computer vision, deep learning, and AI applications in healthcare.
+I'm a final-year Software Engineering student working across Data Science, Machine Learning, and Computer Vision. I enjoy the technical side of building things, but I'm equally interested in understanding *why* they work, and what happens when they don't.
 
-### What I'm building
+### Currently on my desk
 
-**Sign2Sentence — ASL Recognition & Sentence Generation**
+**Sign2Sentence | American Sign Language Recognition**
 
-My graduation project explores recognizing isolated American Sign Language signs from video using landmark extraction and temporal deep learning models, then transforming predicted signs into English sentences and speech.
+One of the harder problems I've worked on is getting a model to recognize sign language from video.
 
-**Tech:** Python · PyTorch · MediaPipe · Bi-GRU · Computer Vision
+My initial experiments used sentence-level ASL data. The results weren't convincing, particularly when testing the model on unseen examples.
 
-### Selected projects
+So I changed the experimental setup.
 
-- **Diabetes Prediction:** Healthcare data analysis and machine learning classification.
-- **Women in Data Datathon:** Third-place team project analyzing maternal and child nutrition.
-- **Brazilian E-commerce Analysis:** SQL-based exploration of business and customer data.
+I'm currently working with a defined vocabulary of 150 signs, extracting body and hand landmarks from video, and training temporal neural networks to recognize movements across frames.
 
-### Currently exploring
+The broader goal is to connect recognition with sentence generation and speech output.
 
-- Deep Learning & Computer Vision
-- Mathematics for Machine Learning
-- AI in Healthcare & Biological Data
+There's still plenty to test, especially outside the training dataset.
 
-### Find me elsewhere
+**Tools:** Python, PyTorch, MediaPipe, Bi-GRU, Computer Vision
 
-- [Portfolio](https://daliakram29.github.io/dalia-akram.github.io/)
-- [My Blog — Dalya Builds with Data](https://dalya.hashnode.dev/)
+### Some of my other work
+
+- **Maternal & Child Nutrition:** Worked with international datasets during the Women in Data Datathon 2026. Our team placed third.
+- **Diabetes Prediction:** Explored clinical data and evaluated machine learning classifiers.
+- **E-commerce Analytics:** Used SQL and visualization to investigate business performance and customer patterns.
+
+### Things I'm spending time on
+
+Understanding deep learning beyond the `model.fit()` stage, improving my computer vision skills, and exploring computational approaches to biological and healthcare problems.
+
+I also write occasionally about projects, experiments, and things I find interesting.
+
+[Portfolio](https://daliakram29.github.io/dalia-akram.github.io/) · [My blog](https://dalya.hashnode.dev/)
+
+*Most of the interesting problems don't end when the code runs.*
