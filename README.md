@@ -23,7 +23,7 @@ I'm also interested in computational approaches to problems in **healthcare and 
 
 **Machine learning & data**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-161B2E?style=for-the-badge&logo=pytorch&logoColor=ED927D) ![scikit-learn](https://img.shields.io/badge/scikit--learn-161B2E?style=for-the-badge&logo=scikitlearn&logoColor=F9BA75) ![Pandas](https://img.shields.io/badge/Pandas-161B2E?style=for-the-badge&logo=pandas&logoColor=CAB6FF) ![NumPy](https://img.shields.io/badge/NumPy-161B2E?style=for-the-badge&logo=numpy&logoColor=9ABFFF) ![Power BI](https://img.shields.io/badge/Power_BI-161B2E?style=for-the-badge&logo=powerbi&logoColor=F9D36E) ![BigQuery](https://img.shields.io/badge/BigQuery-161B2E?style=for-the-badge&logo=googlebigquery&logoColor=8ACBFF)
+![PyTorch](https://img.shields.io/badge/PyTorch-161B2E?style=for-the-badge&logo=pytorch&logoColor=ED927D) ![Pandas](https://img.shields.io/badge/Pandas-161B2E?style=for-the-badge&logo=pandas&logoColor=CAB6FF) ![NumPy](https://img.shields.io/badge/NumPy-161B2E?style=for-the-badge&logo=numpy&logoColor=9ABFFF) ![Power BI](https://img.shields.io/badge/Power_BI-161B2E?style=for-the-badge&logo=powerbi&logoColor=F9D36E) ![BigQuery](https://img.shields.io/badge/BigQuery-161B2E?style=for-the-badge&logo=googlebigquery&logoColor=8ACBFF)
 
 **Development tools**
 
