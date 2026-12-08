@@ -37,7 +37,7 @@ I'm also interested in computational approaches to problems in **healthcare and 
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/Daliakram29/Sign2Sentence-ASL"><img src="assets/sign2sentence.svg" alt="Sign2Sentence — ASL recognition, PyTorch, MediaPipe and Bi-GRU" width="100%" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Daliakram29/Sign2Sentence---ASL.git"><img src="assets/sign2sentence.svg" alt="Sign2Sentence — ASL recognition, PyTorch, MediaPipe and Bi-GRU" width="100%" /></a></td>
 <td width="50%" valign="top"><a href="https://github.com/Daliakram29/NutritionPeer---Women-in-Data-Datathon-2026"><img src="assets/nutrition.svg" alt="NutritionPeer — third place Women in Data Datathon" width="100%" /></a></td>
 </tr>
 </table>
