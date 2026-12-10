@@ -11,9 +11,6 @@
 
 I'm a final-year **Software Engineering** student working with **Data Science, Machine Learning, and Computer Vision**. I like getting into the details of a problem: what the data actually tells us, why a model behaves the way it does, and how to turn an experiment into something useful.
 
-Right now, I'm building **Sign2Sentence**, my graduation project. It uses body and hand landmarks and temporal deep learning models to recognize isolated ASL signs, with a pipeline for generating English sentences and speech.
-
-I'm also interested in computational approaches to problems in **healthcare and biology**.
 
 ## Languages & tools
 
